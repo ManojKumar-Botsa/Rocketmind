@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# RL Checkpoints and logs
+models/
+checkpoints/
+logs/
+runs/
+*.zip
+*.csv
+*.png
+
+# IDE
+.vscode/
+.idea/
+*.swp
